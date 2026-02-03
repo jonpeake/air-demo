@@ -1,0 +1,18 @@
+```{r}
+data |>
+select(foo) |>
+filter(bar) |>
+mutate(baz) |>
+summarise(foo)
+
+
+foo <- function(bar=1,baz=2) list(bar,baz)
+
+fn <- function(x) {
+  if (condition) stop("oh no")
+  if (condition) return(1)
+  if (condition) x <- 1
+  x + 1
+}
+
+```
